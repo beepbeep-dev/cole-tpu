@@ -1,20 +1,19 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+The TPU is a chip that only plays Tetris. There is no program inside: the wires are the game.
+The screen is 16 squares wide and 12 tall. A T piece falls, and when it lands it gets stamped
+into the pile (one bit per square). When a row is all 1s, it clears and everything above drops down.
+
+Designed by Cole, with an AI (Claude) helping write the code.
 
 ## How to test
 
-Explain how to use your project
+Connect a VGA screen, run the clock at 25.175 MHz and press reset.
+
+- ui[0]: move left
+- ui[1]: move right
+- ui[2]: spin
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+TinyVGA PMOD and a VGA screen. Three buttons.
